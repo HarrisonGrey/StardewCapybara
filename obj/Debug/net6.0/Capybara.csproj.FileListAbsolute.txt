@@ -1,0 +1,11 @@
+/home/harrison/RiderProjects/Capybara/Capybara/obj/Debug/net6.0/Capybara.csproj.AssemblyReference.cache
+/home/harrison/RiderProjects/Capybara/Capybara/obj/Debug/net6.0/Capybara.GeneratedMSBuildEditorConfig.editorconfig
+/home/harrison/RiderProjects/Capybara/Capybara/obj/Debug/net6.0/Capybara.AssemblyInfoInputs.cache
+/home/harrison/RiderProjects/Capybara/Capybara/obj/Debug/net6.0/Capybara.AssemblyInfo.cs
+/home/harrison/RiderProjects/Capybara/Capybara/obj/Debug/net6.0/Capybara.csproj.CoreCompileInputs.cache
+/home/harrison/RiderProjects/Capybara/Capybara/bin/Debug/net6.0/Capybara.deps.json
+/home/harrison/RiderProjects/Capybara/Capybara/bin/Debug/net6.0/Capybara.dll
+/home/harrison/RiderProjects/Capybara/Capybara/bin/Debug/net6.0/SMAPI.ModBuildConfig.dll
+/home/harrison/RiderProjects/Capybara/Capybara/bin/Debug/net6.0/SMAPI.Toolkit.dll
+/home/harrison/RiderProjects/Capybara/Capybara/obj/Debug/net6.0/Capybara.csproj.CopyComplete
+/home/harrison/RiderProjects/Capybara/Capybara/obj/Debug/net6.0/Capybara.dll
